@@ -1,0 +1,57 @@
+.header1{
+    max-width: 1600px;
+    margin: auto;
+    position: relative;
+}
+
+.pustoi{
+    background-color: #7E868E;
+    width: 100%;
+    height: 1px;
+    position: absolute;
+    top: 120px;
+    opacity: 10%;
+}
+
+.back{
+    width: 100%;
+}
+
+.header1 h1{
+    position: absolute;
+    top: 50px;
+    left: 100px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.par{
+    position: absolute;
+    top: 50px;
+    right: 360px;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.graph{
+    position: absolute;
+    top: 50px;
+    right: 100px;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.icon{
+    position: absolute;
+    top: 50px;
+    right: 420px;
+    width: 15px;
+}
+
+.phone{
+    position: absolute;
+    top: 53px;
+    right: 265px;
+    width: 15px;
+}

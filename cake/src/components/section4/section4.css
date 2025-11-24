@@ -1,0 +1,61 @@
+.section4{
+    max-width: 1600px;
+    margin: auto;
+}
+
+.button{
+    margin-top: 80px;
+    margin-left: 100px;
+    width: 180px;
+    height: 40px;
+    border: none;
+    border-radius: 5px;
+    background-color: #F2F6FA;
+    color: #2E363E;
+    letter-spacing: 1px;
+}
+
+.br{
+    padding-left: 100px;
+    padding-top: 20px;
+    font-size: 35px;
+}
+
+.section4 ul{
+    padding-left: 115px;
+}
+
+.section4 ul li{
+    padding-top: 20px;
+}
+
+.section4 ul li::marker{
+    color: #5D6AFB;
+}
+
+.button2{
+    background-color: #FED84C;
+    border: #FED84C;
+    border-radius: 5px;
+    width: 180px;
+    height: 50px;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+
+.thirth{
+    position: relative;
+}
+
+.fourth{
+    position: absolute;
+    width: 440px;
+    top: -600px;
+    right: 200px;
+}
+
+.name{
+    background-color: #2E363E;
+    font-size: 250px;
+    font-weight: 600;
+}

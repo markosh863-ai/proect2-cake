@@ -1,0 +1,78 @@
+.section1{
+    max-width: 1600px;
+    margin: auto;
+    position: relative;
+}
+
+.btn{
+    width: 150px;
+    height: 40px;
+    color: #2E363E;
+    background-color: #F2F6FA;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    left: 100px;
+    letter-spacing: 1px;
+    bottom: 600px;
+}
+
+.section1 h1{
+    position: absolute;
+    left: 100px;
+    color: #fff;
+    font-size: 35px;
+    bottom: 440px;
+}
+
+.text{
+    position: absolute;
+    color: white;
+    left: 100px;
+    bottom: 370px;
+}
+
+.btn1{
+    width: 200px;
+    height: 65px;
+    color: #2E363E;
+    background-color: #FED84C;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    left: 100px;
+    letter-spacing: 1px;
+    bottom: 270px;
+}
+
+.text1{
+    position: absolute;
+    color: #FFFFFF;
+    bottom: 283px;
+    left: 315px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    line-height: 20px;
+    font-weight: 400;
+}
+
+.logo{
+    position: absolute;
+    width: 200px;
+    bottom: 450px;
+    left: -80px;
+}
+
+.logo1{
+    position: absolute;
+    width: 180px;
+    bottom: 100px;
+    right: 80px;
+    transform: rotate(250deg);
+}
+
+.logo2{
+    position: absolute;
+    width: 150px;
+    bottom: 50px;
+}

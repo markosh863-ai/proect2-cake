@@ -1,0 +1,142 @@
+.web{
+    max-width: 1600px;
+    margin: auto;
+    background-color: #081130;
+    height: 1030px;
+}
+
+.read{
+    text-align: center;
+    font-size: 25px;
+    font-weight: 500;
+    color: #fff;
+}
+
+.last-leaf{
+    width: 100px;
+    transform: rotate(70deg);
+    margin-left: 200px;
+    margin-top: -50px;
+}
+
+.last-one{
+    width: 100%;
+}
+
+.web2{
+    background-color: white;
+    width: 250px;
+    height: 350px;
+    position: relative;
+    opacity: 10%;
+    border-radius: 5px;
+    margin-top: 50px;
+}
+
+.women5{
+    width: 160px;
+    margin-top: 35px;
+}
+
+.elena{
+    font-size: 15px;
+    color: #2E363E;
+    position: absolute;
+    left: -20px;
+    bottom: 50px;
+}
+
+.sank{
+    color: #A6AEB6;
+    position: absolute;
+    left: -20px;
+    bottom: 30px;
+    font-size: 12px;
+}
+
+.web3{
+    background-color: white;
+    width: 730px;
+    height: 400px;
+    border-radius: 5px;
+    margin-left: 270px;
+    margin-top: -380px;
+    position: relative;
+}
+
+.zapi{
+    position: absolute;
+    top: 65px;
+    left: 50px;
+    font-size: 50px;
+    color: #5D6AFB;
+}
+
+.paragraph{
+    position: absolute;
+    left: 50px;
+    top: 110px;
+    font-size: 20px;
+    font-weight: 100;
+    color: #2E363E;
+    padding-top: -100px;
+}
+
+.paragraph2{
+    position: absolute;
+    left: 50px;
+    top: 170px;
+    font-size: 12px;
+    font-weight: 100;
+    color: #2E363E;
+    padding-top: -100px;
+}
+
+.web3 a{
+    position: absolute;
+    left: 50px;
+    top: 300px;
+    color: #4A94FF;
+    font-size: 12px;
+    text-decoration: none;
+    border-bottom: 2px dotted;
+    padding-bottom: 3px;
+}
+
+.web3 img{
+    width: 250px;
+    position: absolute;
+    right: 35px;
+    top: 35px;
+}
+
+.paragraph3{
+    position: absolute;
+    right: 80px;
+    top: 300px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #2E363E;
+    padding-top: -100px;
+}
+
+.paragraph4{
+    position: absolute;
+    right: 100px;
+    top: 330px;
+    font-size: 12px;
+    font-weight: 100;
+    color: #A6AEB6;
+    padding-top: -100px;
+}
+
+.none{
+    position: absolute;
+    left: 633px;
+    width: 50px;
+    transform: rotate(70deg)
+}
+.new-img1{
+    height: 320px;
+    width: 100%;
+}
